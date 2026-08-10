@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_s_input",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_s_input",
+  "parent":{
+    "name":"Inputs",
+    "path":"folders/Requiem_das_Masaras/Complementar/Inputs.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

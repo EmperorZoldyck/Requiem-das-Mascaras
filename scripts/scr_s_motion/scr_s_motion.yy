@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_s_motion",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_s_motion",
+  "parent":{
+    "name":"Motion",
+    "path":"folders/Requiem_das_Masaras/Complementar/Motion.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

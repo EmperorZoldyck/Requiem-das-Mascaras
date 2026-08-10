@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_dialog_content",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_dialog_content",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Requiem_das_Masaras/Primarios/Dialog/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

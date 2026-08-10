@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_transition_enums",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_transition_enums",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Requiem_das_Masaras/Primarios/Transition/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

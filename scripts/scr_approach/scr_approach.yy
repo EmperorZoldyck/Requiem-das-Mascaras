@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_approach",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_approach",
+  "parent":{
+    "name":"Math",
+    "path":"folders/Requiem_das_Masaras/Core/Math.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

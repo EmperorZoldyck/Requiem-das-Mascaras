@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_knockback",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_knockback",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Requiem_das_Masaras/Primarios/Player_configs/Knockback/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

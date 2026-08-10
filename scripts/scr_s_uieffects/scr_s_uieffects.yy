@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_s_uieffects",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_s_uieffects",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Requiem_das_Masaras/Complementar/UIEffects/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

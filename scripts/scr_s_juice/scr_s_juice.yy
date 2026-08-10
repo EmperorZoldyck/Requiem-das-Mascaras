@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_s_juice",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_s_juice",
+  "parent":{
+    "name":"Juiice",
+    "path":"folders/Requiem_das_Masaras/Complementar/Juiice.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_s_crtcontroller",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_s_crtcontroller",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Requiem_das_Masaras/Primarios/CRTCombs/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

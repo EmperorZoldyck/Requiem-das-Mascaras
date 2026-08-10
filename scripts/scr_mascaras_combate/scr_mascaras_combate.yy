@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_mascaras_combate",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_mascaras_combate",
+  "parent":{
+    "name":"Combate",
+    "path":"folders/Scripts/Combate.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

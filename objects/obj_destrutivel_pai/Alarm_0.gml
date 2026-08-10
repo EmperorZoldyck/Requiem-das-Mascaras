@@ -1,0 +1,1 @@
+estado = scr_destruir_em_cadeia;

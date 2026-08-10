@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_s_foliage",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_s_foliage",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Requiem_das_Masaras/Complementar/Foliage/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

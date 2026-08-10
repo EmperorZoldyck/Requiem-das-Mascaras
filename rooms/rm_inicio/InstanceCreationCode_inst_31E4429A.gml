@@ -1,0 +1,1 @@
+nav = scr_nav_agent_create(id);

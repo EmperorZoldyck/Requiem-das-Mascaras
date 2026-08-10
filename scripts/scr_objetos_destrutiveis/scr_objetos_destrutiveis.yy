@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_objetos_destrutiveis",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_objetos_destrutiveis",
+  "parent":{
+    "name":"Objetos",
+    "path":"folders/Scripts/Objetos.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

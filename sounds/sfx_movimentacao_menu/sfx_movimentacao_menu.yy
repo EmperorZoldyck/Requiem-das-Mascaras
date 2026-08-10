@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sfx_movimentacao_menu",
+  "audioGroupId":{
+    "name":"audiogroup_sfx",
+    "path":"audiogroups/audiogroup_sfx",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.060408164,
+  "exportDir":"",
+  "name":"sfx_movimentacao_menu",
+  "parent":{
+    "name":"SFXs",
+    "path":"folders/Sounds/SFXs.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_movimentacao_menu.mp3",
+  "volume":1.0,
+}

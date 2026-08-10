@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_s_blood_api",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_s_blood_api",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Requiem_das_Masaras/Complementar/Blood/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

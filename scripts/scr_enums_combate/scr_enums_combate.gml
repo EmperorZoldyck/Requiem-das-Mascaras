@@ -1,0 +1,8 @@
+enum PERSONALIDADE
+{
+    NENHUMA,
+    IRA,
+    OBSESSAO,
+    VINGANCA,
+    MISERICORDIA
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_s_easing",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_s_easing",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Requiem_das_Masaras/Complementar/Easing/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

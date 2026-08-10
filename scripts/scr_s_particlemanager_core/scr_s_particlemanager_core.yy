@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_s_particlemanager_core",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_s_particlemanager_core",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Requiem_das_Masaras/Complementar/Aux_ParticleManager/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

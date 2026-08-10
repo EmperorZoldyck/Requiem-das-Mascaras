@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_core_movement",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_core_movement",
+  "parent":{
+    "name":"Movement",
+    "path":"folders/Requiem_das_Masaras/Core/Movement.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
