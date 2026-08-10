@@ -376,7 +376,6 @@
     {"name":"spr_slot","order":6,"path":"sprites/spr_slot/spr_slot.yy",},
     {"name":"spr_tela_vazia","order":18,"path":"sprites/spr_tela_vazia/spr_tela_vazia.yy",},
     {"name":"spr_teste_back","order":12,"path":"sprites/spr_teste_back/spr_teste_back.yy",},
-    {"name":"spr_teste_back02","order":15,"path":"sprites/spr_teste_back02/spr_teste_back02.yy",},
     {"name":"spr_teste_e","order":12,"path":"sprites/spr_teste_e/spr_teste_e.yy",},
     {"name":"spr_teste_houses","order":14,"path":"sprites/spr_teste_houses/spr_teste_houses.yy",},
     {"name":"spr_teste_mini","order":9,"path":"sprites/spr_teste_mini/spr_teste_mini.yy",},

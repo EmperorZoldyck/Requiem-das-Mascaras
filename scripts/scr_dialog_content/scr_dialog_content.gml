@@ -3,7 +3,7 @@
 // texto, que monta as páginas via scr_texto/scr_opcao (dialog_builder.gml)
 // e pode encadear para outros nós através dos ids passados a scr_opcao.
 
-/// @param texto_id
+/// @param texto_id 
 /// @description
 /// Monta o diálogo correspondente a texto_id, chamando scr_texto/
 /// scr_opcao/scr_texto_cor/scr_texto_flutuar/scr_texto_tremer/
